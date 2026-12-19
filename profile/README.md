@@ -6,8 +6,13 @@ AIGov provides practical infrastructure for operational AI governance — connec
 
 [Website](https://govbase.dev) · [Documentation](https://govbase.dev) · [Contact](mailto:hello@govbase.dev)
 
----
+## Start here
 
+- **[Use AIGov Core](https://github.com/AIGovDev/aigov-core)** — run the open-source audit runtime and inspect how a recorded governance decision was derived.
+- **[Learn agent reliability](https://github.com/MonikaDvorackova/ai-agent-reliability-from-scratch)** — follow a free course on authorization, execution, and state verification using local synthetic scenarios.
+- **[Verify a sample export](https://aigov-evidence-verifier.silkybulb3.chatgpt.site/)** — inspect a supported signed evidence export in your browser. The verifier checks the export; it does not prove that an external action occurred.
+
+---
 ## What we build
 
 AIGov focuses on turning AI governance from documentation into an operational engineering discipline.

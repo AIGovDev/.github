@@ -1,5 +1,7 @@
 # AIGov
 
+**Permission is all you need.**
+
 ### AI governance infrastructure for organizations building, deploying, and auditing AI systems.
 
 AIGov provides practical infrastructure for operational AI governance — connecting AI systems, risk management, policies, evidence, and accountability.
